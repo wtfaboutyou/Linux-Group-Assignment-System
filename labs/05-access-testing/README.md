@@ -203,7 +203,6 @@ Screenshots:
 
 ![verify-acl-in guru-session.png](evidence/verify-acl-in%20guru-session.png)
 
-If any file is missing, it is not yet available. Do not create placeholder or fabricated screenshots.
 
 ## Conclusion
 
