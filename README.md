@@ -142,4 +142,4 @@ Evidence screenshots are stored per lab under each `labs/*/evidence/` directory.
 
 ## Author
 
-Avrillia Zahra Khoirun Nisa
+[Avrillia Zahra Khoirun Nisa](https://buktikarya.id/contributors/avrillia-zahra-khoirun-nisa)
