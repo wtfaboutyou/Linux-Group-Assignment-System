@@ -92,6 +92,12 @@ Evidence files in `evidence/`:
 | `group-membership.png` | The six `usermod -aG` commands followed by `id` output for each student |
 | `verify-group-membership.png` | `groups` output for `siswa1`–`siswa6`, each showing the matching `kelompok_*` group |
 
+Screenshots:
+
+![group-membership.png](evidence/group-membership.png)
+
+![verify-group-membership.png](evidence/verify-group-membership.png)
+
 If evidence is missing, it is not yet available. Do not create placeholder images.
 
 ## Conclusion

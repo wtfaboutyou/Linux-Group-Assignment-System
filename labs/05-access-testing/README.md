@@ -187,6 +187,22 @@ Evidence files in `evidence/`:
 | `configure-acl.png` | `getfacl` output for the three directories showing `user:guru:r-x` (and `getfacl` on the files, denied without root) |
 | `verify-acl-in guru-session.png` | `su - guru`: `cat` of all three `tugas.txt` files succeeds, `touch file-baru.txt` is denied |
 
+Screenshots:
+
+![isi-file-tugas.png](evidence/isi-file-tugas.png)
+
+![chown-chmod-660.png](evidence/chown-chmod-660.png)
+
+![student-own-other-group-access-denied.png](evidence/student-own-other-group-access-denied.png)
+
+![teacher-read-access.jpg](evidence/teacher-read-access.jpg)
+
+![teacher-write-denied.png](evidence/teacher-write-denied.png)
+
+![configure-acl.png](evidence/configure-acl.png)
+
+![verify-acl-in guru-session.png](evidence/verify-acl-in%20guru-session.png)
+
 If any file is missing, it is not yet available. Do not create placeholder or fabricated screenshots.
 
 ## Conclusion

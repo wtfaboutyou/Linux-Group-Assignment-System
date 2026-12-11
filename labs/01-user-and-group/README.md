@@ -107,6 +107,16 @@ Evidence files in `evidence/`:
 | `passwd-guru.png` | `sudo passwd guru` ending with `passwd: password updated successfully` |
 | `verify-users-groups.png` | `getent group` for the three groups and `getent passwd` for all seven accounts |
 
+Screenshots:
+
+![create-groups-users.png](evidence/create-groups-users.png)
+
+![set-passwd.png](evidence/set-passwd.png)
+
+![passwd-guru.png](evidence/passwd-guru.png)
+
+![verify-users-groups.png](evidence/verify-users-groups.png)
+
 Evidence availability is not guaranteed. If a file is missing, it is not yet available; do not create placeholder images.
 
 ## Conclusion

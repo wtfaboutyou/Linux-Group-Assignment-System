@@ -87,6 +87,12 @@ Evidence files in `evidence/`:
 | `initial-folder-permission.jpg` | The `sudo mkdir -p` commands that create `/srv/pengumpulan-tugas` and the three group directories |
 | `permission-analysis.png` | `ls -ld`, `ls -l`, and `stat` output for `/srv/pengumpulan-tugas` and each group directory (owner, group, and mode) |
 
+Screenshots:
+
+![initial-folder-permission.jpg](evidence/initial-folder-permission.jpg)
+
+![permission-analysis.png](evidence/permission-analysis.png)
+
 If evidence is missing, it is not yet available. Do not create placeholders.
 
 ## Conclusion

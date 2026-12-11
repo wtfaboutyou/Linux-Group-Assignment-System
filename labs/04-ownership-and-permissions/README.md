@@ -91,6 +91,10 @@ Evidence files in `evidence/`:
 |---|---|
 | `chown-chmod-ls-ld.png` | The `chown root:kelompok_*` and `chmod 2770` commands for all three directories, plus the `ls -ld /srv/pengumpulan-tugas/*` verification output |
 
+Screenshots:
+
+![chown-chmod-ls-ld.png](evidence/chown-chmod-ls-ld.png)
+
 If evidence is missing, it is not yet available. Do not create placeholders.
 
 ## Conclusion
